@@ -21,3 +21,17 @@ data/candidates/
 restructure_notes
 # kept local
 report-09-12-URLchecker.ipynb
+# kept local, not in the public repo
+.vscode/
+CLAUDE.md
+data/mined/*.log
+data/mined/backup_*/
+results/nli-MiniLM2-L6-H768_page_full/
+results/nli-MiniLM2-L6-H768_page_full_zeroshot/
+results/nli-deberta-v3-small_page_full/
+results/nli-deberta-v3-small_page_full_zeroshot/
+results/nli-deberta-v3-xsmall_page_full/
+results/nli-deberta-v3-xsmall_page_full_repeat/
+results/nli-deberta-v3-xsmall_page_full_zeroshot/
+results/nli-distilroberta-base_page_full/
+results/nli-distilroberta-base_page_full_zeroshot/

@@ -1,0 +1,9 @@
+{
+  "run": "lexical_fit",
+  "split": "test",
+  "data_dir": "./data/processed_plausible",
+  "rounds_dir": null,
+  "rate": 0.001472,
+  "links": 8449,
+  "seconds": 55.7
+}

@@ -1,0 +1,104 @@
+{
+  "run": "comparison_xsmall",
+  "data_dir": "./data/processed_plausible",
+  "rate": 0.001472,
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "train_minutes": 378.2,
+  "counts": {
+    "train_links": 118844,
+    "train_used": 116319,
+    "train_mislinks_used": 53366,
+    "train_mislinks_without_fix": 2525,
+    "train_correct_without_candidates": 0,
+    "candidates_cut": 103,
+    "val_links": 7592
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "step": 3635,
+      "minutes": 188.9,
+      "val_pr_auc": 0.1728,
+      "val_flag_rate": 0.1871
+    },
+    {
+      "epoch": 2,
+      "step": 7270,
+      "minutes": 378.2,
+      "val_pr_auc": 0.1383,
+      "val_flag_rate": 0.1519
+    }
+  ],
+  "best_epoch": 1,
+  "val": {
+    "threshold": 0.1815,
+    "target_recall": 0.9,
+    "overall": {
+      "n": 7592,
+      "mislinks": 57,
+      "flag_rate": 0.1871,
+      "recall": 0.9123,
+      "false_positive_rate": 0.1861,
+      "precision": 0.0072,
+      "pr_auc": 0.1728,
+      "roc_auc": 0.9238
+    },
+    "fix_suggested": 43,
+    "real_caught": 52,
+    "intervals": {
+      "overall.pr_auc": {
+        "mean": 0.188,
+        "ci_low": 0.1016,
+        "ci_high": 0.2807
+      },
+      "overall.roc_auc": {
+        "mean": 0.9244,
+        "ci_low": 0.8869,
+        "ci_high": 0.956
+      },
+      "overall.recall": {
+        "mean": 0.9135,
+        "ci_low": 0.8474,
+        "ci_high": 0.9655
+      },
+      "overall.precision": {
+        "mean": 0.0072,
+        "ci_low": 0.0067,
+        "ci_high": 0.0077
+      },
+      "overall.flag_rate": {
+        "mean": 0.1873,
+        "ci_low": 0.1797,
+        "ci_high": 0.1946
+      },
+      "real_pairs.pr_auc": {
+        "mean": 0.9386,
+        "ci_low": 0.8888,
+        "ci_high": 0.9801
+      }
+    }
+  },
+  "stress": {
+    "links": 57,
+    "median_p_own": 0.6743,
+    "median_p_best": 0.2065
+  },
+  "fingerprint": {
+    "data": "3ed28f787cf3",
+    "code": "4a98fc471dc8",
+    "settings": {
+      "base": "cross-encoder/nli-deberta-v3-xsmall",
+      "epochs": 2.0,
+      "lr": 3e-05,
+      "head_lr_scale": 10.0,
+      "batch_links": 16,
+      "grad_accum": 2,
+      "weight_decay": 0.01,
+      "warmup": 0.06,
+      "max_train_links": null,
+      "max_eval_links": null,
+      "seed": 0
+    }
+  }
+}

@@ -1,0 +1,27 @@
+# Step 1: zero-shot baseline. How well do pretrained NLI models detect mislinks without any fine-tuning?
+#   python -m url2vec.archive.pairwise.train --config url2vec/archive/pairwise/configs/steps/1_baseline.yaml
+# Inference only (no training), but each model scores ~27k pairs (val, test, val/test_generated) plus a bootstrap.
+# Measured on a MacBook (MPS), 2026-10-28: ~1 h 20 min in total. deberta-v3-xsmall 26 min (incl. download),
+# MiniLM 8 min, distilroberta 9 min, deberta-v3-small 35 min. DeBERTa models are the slow ones on a Mac.
+
+models:
+  - cross-encoder/nli-deberta-v3-xsmall          # ~71M
+  - cross-encoder/nli-MiniLM2-L6-H768            # ~82M
+  - cross-encoder/nli-distilroberta-base         # ~82M
+  - cross-encoder/nli-deberta-v3-small           # ~142M
+  # - MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli  # ~184M, upper bound for "light-weight"
+
+contexts:
+  - page        # the same context as the fine-tuned models of step 2
+
+targets:
+  - full
+
+zero_shot_baseline: true
+markups: []     # no fine-tuning in this step
+
+defaults:
+  max_length: 256
+  max_eval_samples: 4000
+  window_tokens: 20   # for the context bins of the test metrics
+  seed: 0

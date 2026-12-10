@@ -1,0 +1,23 @@
+.venv/
+.env
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+# website sources and upstream repositories (downloaded, see README)
+data/websites/
+data/repos/
+# trained models (large); results/ is small and worth keeping
+models/
+# W&B logs and Colab Enterprise bundles (02_model_finetuning.ipynb, Running on Colab Enterprise)
+wandb/
+url2vec_bundle.tar.gz
+url2vec_results.tar.gz
+url2vec_models.tar.gz
+# data rebuilt by commands (python -m url2vec.preprocess ..., python -m url2vec.candidates build; see README)
+data/processed*/
+data/candidates/
+# local editor and Claude Code settings
+.claude/settings.local.json
+restructure_notes
+# kept local
+report-09-12-URLchecker.ipynb

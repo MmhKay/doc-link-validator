@@ -1,0 +1,10 @@
+{
+  "run": "nli-deberta-v3-xsmall_page_full_plausible",
+  "split": "test",
+  "data_dir": "./data/processed_plausible",
+  "rounds_dir": null,
+  "rate": 0.001472,
+  "links": 8449,
+  "pairs": 139924,
+  "score_seconds": 237.0
+}

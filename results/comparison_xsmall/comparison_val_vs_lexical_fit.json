@@ -1,0 +1,75 @@
+{
+  "run": "comparison_xsmall",
+  "baseline": "lexical_fit",
+  "rate": 0.001472,
+  "links": 7592,
+  "real_mislinks": 57,
+  "stopping": {
+    "t1": 0.95,
+    "t2": 0.1,
+    "recall": 0.8245614035087719,
+    "flag_rate": 0.14923708232226218,
+    "checked": 3.454293993677555,
+    "target_recall": null
+  },
+  "threshold_every_candidate": 0.1815,
+  "threshold_baseline": -0.1491,
+  "setups": {
+    "new (stopping)": {
+      "pr_auc": 0.1825,
+      "recall": 0.8246,
+      "flag_rate": 0.1492,
+      "precision": 0.0081
+    },
+    "new (every candidate)": {
+      "pr_auc": 0.1728,
+      "recall": 0.9123,
+      "flag_rate": 0.1871,
+      "precision": 0.0072
+    },
+    "baseline (margin)": {
+      "pr_auc": 0.0066,
+      "recall": 0.9123,
+      "flag_rate": 0.639,
+      "precision": 0.0021
+    }
+  },
+  "suggestions_of_caught": {
+    "caught": 47,
+    "right_fix": 38,
+    "none": 1,
+    "wrong_fix": 8
+  },
+  "checked": {
+    "mean": 3.45,
+    "p90": 3.0,
+    "every_candidate_mean": 16.11
+  },
+  "vs_baseline": {
+    "new (stopping)": {
+      "pr_auc": {
+        "difference": 0.1916,
+        "ci_low": 0.1016,
+        "ci_high": 0.283
+      },
+      "flag_rate": {
+        "difference": -0.4895,
+        "ci_low": -0.4998,
+        "ci_high": -0.4795
+      }
+    },
+    "new (every candidate)": {
+      "pr_auc": {
+        "difference": 0.1808,
+        "ci_low": 0.094,
+        "ci_high": 0.2698
+      },
+      "flag_rate": {
+        "difference": -0.4515,
+        "ci_low": -0.4618,
+        "ci_high": -0.4419
+      }
+    }
+  },
+  "better": false
+}

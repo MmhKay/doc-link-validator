@@ -1,0 +1,105 @@
+{
+  "run": "lexical_fit",
+  "split": "val",
+  "data_dir": "./data/processed_plausible",
+  "rounds_dir": null,
+  "rate": 0.001472,
+  "links": 7592,
+  "seconds": 16.7,
+  "own": {
+    "threshold": -1.143,
+    "target_recall": 0.9,
+    "overall": {
+      "n": 7592,
+      "mislinks": 57,
+      "flag_rate": 0.6858,
+      "recall": 0.9123,
+      "false_positive_rate": 0.6855,
+      "precision": 0.002,
+      "pr_auc": 0.0024,
+      "roc_auc": 0.6578
+    },
+    "fix_suggested": 33,
+    "real_caught": 52,
+    "intervals": {
+      "overall.pr_auc": {
+        "mean": 0.0025,
+        "ci_low": 0.002,
+        "ci_high": 0.0033
+      },
+      "overall.roc_auc": {
+        "mean": 0.6585,
+        "ci_low": 0.6047,
+        "ci_high": 0.7094
+      },
+      "overall.recall": {
+        "mean": 0.9128,
+        "ci_low": 0.8448,
+        "ci_high": 0.9655
+      },
+      "overall.precision": {
+        "mean": 0.002,
+        "ci_low": 0.0018,
+        "ci_high": 0.0021
+      },
+      "overall.flag_rate": {
+        "mean": 0.6859,
+        "ci_low": 0.6765,
+        "ci_high": 0.6955
+      },
+      "real_pairs.pr_auc": {
+        "mean": 0.8589,
+        "ci_low": 0.7733,
+        "ci_high": 0.9417
+      }
+    }
+  },
+  "margin": {
+    "threshold": -0.1491,
+    "target_recall": 0.9,
+    "overall": {
+      "n": 7592,
+      "mislinks": 57,
+      "flag_rate": 0.639,
+      "recall": 0.9123,
+      "false_positive_rate": 0.6386,
+      "precision": 0.0021,
+      "pr_auc": 0.0066,
+      "roc_auc": 0.7471
+    },
+    "fix_suggested": 34,
+    "real_caught": 52,
+    "intervals": {
+      "overall.pr_auc": {
+        "mean": 0.0073,
+        "ci_low": 0.0045,
+        "ci_high": 0.0111
+      },
+      "overall.roc_auc": {
+        "mean": 0.7477,
+        "ci_low": 0.6949,
+        "ci_high": 0.8008
+      },
+      "overall.recall": {
+        "mean": 0.9138,
+        "ci_low": 0.8571,
+        "ci_high": 0.9655
+      },
+      "overall.precision": {
+        "mean": 0.0021,
+        "ci_low": 0.002,
+        "ci_high": 0.0022
+      },
+      "overall.flag_rate": {
+        "mean": 0.6389,
+        "ci_low": 0.6295,
+        "ci_high": 0.6485
+      },
+      "real_pairs.pr_auc": {
+        "mean": 0.8857,
+        "ci_low": 0.8211,
+        "ci_high": 0.9418
+      }
+    }
+  }
+}
